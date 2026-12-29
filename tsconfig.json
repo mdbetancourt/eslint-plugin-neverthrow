@@ -4,7 +4,7 @@
     "module": "CommonJS",
     "rootDir": "./",
     "outDir": "dist",
-    "declaration": false,
+    "declaration": true,
     "strict": true,
     "noUnusedLocals": true,
     "noUnusedParameters": true,
